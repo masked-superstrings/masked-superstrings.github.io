@@ -315,6 +315,7 @@ h2{margin-top:42px}
   <section id="news">
     <h2>News</h2>
     <ul class="news">
+      <li><span class="date">Dec 2026</span> <span>New version of the masked superstrings paper, <a href="https://hal.science/hal-03970624"><i>Masked superstrings for compact <span class="nw"><i>k</i>-mer</span> set representation beyond de Bruijn graphs</i></a>, on HAL (bioRxiv update pending): scalable BiGreedy construction, near-optimality, and threefold compression of Logan unitig archives.</span></li>
       <li><span class="date">Nov 2026</span> <span><a href="https://github.com/masked-superstrings/fmsi2">FMSI2</a>, a parallelized successor of FMSI, one to two orders of magnitude faster.</span></li>
       <li><span class="date">Oct 2026</span> <span><a href="https://doi.org/10.1177/15578666261491601">Pareto optimization of masked superstrings</a> published in <i>J. Comput. Biol.</i> (<a href="https://brinda.eu/papers/2026-PlachyEtAl-JCB.pdf">PDF</a>).</span></li>
       <li><span class="date">Oct 2026</span> <span><a href="https://github.com/RagnarGrootKoerkamp/pandedup">Pandedup</a> by Ragnar Groot Koerkamp computes masked superstrings with parallel BiGreedy (<a href="https://curiouscoding.nl/posts/pandedup-log/">blog post</a>).</span></li>
@@ -403,7 +404,7 @@ h2{margin-top:42px}
           <div class="bars"><i class="k-unitigs" style="--v:1"></i><i class="k-simplitigs" style="--v:1.132"><b>1.1×</b></i><i class="cut k-matchtigs"><b>17.3×</b></i><i class="k-bigreedy" style="--v:3.405"><b>3.4×</b></i><i class="best k-pandedup" style="--v:1.243"><b>1.2×</b></i></div>
 <!-- /gen:cost -->
           </div>
-          <figcaption class="caption">Length of <span class="nw"><i>k</i>-mer</span> set representations and time to compute them from the input sequences (<i>k</i>&nbsp;=&nbsp;31), relative to unitigs (purple lines). Unitigs, greedy simplitigs and greedy matchtigs were computed with <a href="https://github.com/algbio/ggcat">GGCAT</a> (8 threads); masked superstrings with BiGreedy from the unitigs, using <a href="https://github.com/masked-superstrings/kmercamel">KmerCamel</a> (1 thread) or <a href="https://github.com/RagnarGrootKoerkamp/pandedup">Pandedup</a> (8 threads); the better of the two is in bold. Bars beyond 6× are truncated; matchtigs of the human reads did not finish within 24&nbsp;h. Adapted from Fig.&nbsp;2 of the upcoming new version of the <a href="#ms">masked superstrings paper</a>.</figcaption>
+          <figcaption class="caption">Length of <span class="nw"><i>k</i>-mer</span> set representations and time to compute them from the input sequences (<i>k</i>&nbsp;=&nbsp;31), relative to unitigs (purple lines). Unitigs, greedy simplitigs and greedy matchtigs were computed with <a href="https://github.com/algbio/ggcat">GGCAT</a> (8 threads); masked superstrings with BiGreedy from the unitigs, using <a href="https://github.com/masked-superstrings/kmercamel">KmerCamel</a> (1 thread) or <a href="https://github.com/RagnarGrootKoerkamp/pandedup">Pandedup</a> (8 threads); the better of the two is in bold. Bars beyond 6× are truncated; matchtigs of the human reads did not finish within 24&nbsp;h. Adapted from Fig.&nbsp;2 of the new version of the <a href="#ms">masked superstrings paper</a>.</figcaption>
         </figure>
         <p>BiGreedy is implemented in <a href="https://github.com/masked-superstrings/kmercamel">KmerCamel</a> and, in parallel, in <a href="https://github.com/RagnarGrootKoerkamp/pandedup">Pandedup</a>.</p>
       </div></details>
@@ -427,7 +428,7 @@ h2{margin-top:42px}
           </div>
 <!-- /gen:optimal -->
           <div class="sc-x">de Bruijn graph contiguity <span>(mean unitig length minus <i>k</i>)</span></div>
-          <figcaption class="caption">Length of <span class="nw"><i>k</i>-mer</span> set representations above the cycle-cover lower bound. Each point is one tested condition (dataset, <i>k</i>, pangenome size, subsampling rate or abundance threshold); the numbers on the right are medians. Adapted from a supplementary figure of the upcoming new version of the <a href="#ms">masked superstrings paper</a>.</figcaption>
+          <figcaption class="caption">Length of <span class="nw"><i>k</i>-mer</span> set representations above the cycle-cover lower bound. Each point is one tested condition (dataset, <i>k</i>, pangenome size, subsampling rate or abundance threshold); the numbers on the right are medians. Adapted from a supplementary figure of the new version of the <a href="#ms">masked superstrings paper</a>.</figcaption>
         </figure>
       </div></details>
       <details class="sec" id="compression"><summary><span>Masked superstrings improve compression</span></summary><div class="body">
@@ -467,7 +468,7 @@ h2{margin-top:42px}
 <!-- /gen:compression -->
           </tbody>
           </table>
-          <figcaption class="caption">Size of compressed masked superstrings (superstring compressed with xz or GeCo3, mask with bzip2) and how many times smaller they are than the best compressed SPSS: the smaller of simplitigs and matchtigs, or simplitigs alone where matchtigs could not be computed. Darker cells mean larger reductions. Adapted from Fig.&nbsp;4 of the upcoming new version of the <a href="#ms">masked superstrings paper</a>.</figcaption>
+          <figcaption class="caption">Size of compressed masked superstrings (superstring compressed with xz or GeCo3, mask with bzip2) and how many times smaller they are than the best compressed SPSS: the smaller of simplitigs and matchtigs, or simplitigs alone where matchtigs could not be computed. Darker cells mean larger reductions. Adapted from Fig.&nbsp;4 of the new version of the <a href="#ms">masked superstrings paper</a>.</figcaption>
         </figure>
         <p>The BMS storage format combines a BiGreedy superstring, its mask, unitig boundaries and unitig abundances. On a randomized benchmark of 400 accessions from the Logan archive, spanning bacterial WGS, RNA-seq, human WGS and human-associated metagenomes, it reduced the compressed size of unitigs with abundances threefold (from 61.7&nbsp;GB to 20.0&nbsp;GB), while recovering them exactly.</p>
       </div></details>
@@ -536,7 +537,7 @@ h2{margin-top:42px}
         <div class="venue"><em>RECOMB-Seq 2023; bioRxiv, 2023</em></div>
         <div class="doi">DOI: <a href="https://doi.org/10.1101/2023.02.01.526717">10.1101/2023.02.01.526717</a></div>
         <p class="description">The original masked superstring framework, which unifies textual <i>k</i>-mer set representations such as simplitigs and matchtigs, together with its computational complexity and greedy construction algorithms implemented in KmerCamel.</p>
-        <p class="description">A new version of the paper, <i>Masked superstrings for compact <span class="nw"><i>k</i>-mer</span> set representation beyond de Bruijn graphs</i>, is forthcoming, with the scalable BiGreedy <a href="#construction">construction</a>, the <a href="#optimality">near-optimality</a> of the resulting superstrings, and the <a href="#compression">compression</a> of Logan unitig archives.</p>
+        <p class="description">A new version of the paper, <i>Masked superstrings for compact <span class="nw"><i>k</i>-mer</span> set representation beyond de Bruijn graphs</i>, is available on <a href="https://hal.science/hal-03970624">HAL</a> (bioRxiv update pending), with the scalable BiGreedy <a href="#construction">construction</a>, the <a href="#optimality">near-optimality</a> of the resulting superstrings, and the <a href="#compression">compression</a> of Logan unitig archives.</p>
         <div class="links">
           <a href="https://brinda.eu/papers/2023-SladkyEtAl-RECOMBSeq.pdf">PDF</a>
           <a href="https://doi.org/10.1101/2023.02.01.526717">Preprint</a>
